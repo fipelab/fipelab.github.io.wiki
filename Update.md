@@ -1,3 +1,25 @@
+# v3.5.6
+## [En]
+* Added: Streaming URLs to Network(STREAM) Service
+* Improved: Enhanced sharing program connectivity with other apps
+* Fixed: Minor bug
+
+## [Ko]
+* 추가 : 네트워크에 URL 스트리밍(STREAM) 서비스
+* 개선 : 다른앱으로 공유 프로그램 연결 보강
+* 수정 : 마이너 버그 수정
+
+# v3.5.5
+## [En]
+* Added : Network list sorting function
+* Added : TREND search loading screen
+* Fixed : Minor bug
+
+## [Ko]
+* 추가 : 네트워크 리스트 정렬 기능
+* 추가 : 트랜드 검색 로딩 화면
+* 수정 : 마이너 버그 수정
+
 # v3.5.4
 ## [En]
 * Fixed : TREND Search Bug
