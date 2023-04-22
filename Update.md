@@ -1,3 +1,40 @@
+# v3.5.9
+## [En]
+* Added: OTG Video Playback (Subtitle Support)
+* Added: When connecting to OTG, add OTG in the ' Side Menu'
+* Added: Add OTG Cache File Delete item ’Setting-General-Delete history and thumbnail’ / ‘Trash can button in the upper right corner of the USB list’
+* Fixed: Minor bug
+
+## [Ko]
+* 추가 : OTG 영상 재생 기능(자막 지원) 
+* 추가 : OTG 연결시 ‘사이드 메뉴’에 OTG 추가
+* 추가 : OTG 캐시파일 삭제 항목 추가 “설정-일반-사용기록 및 섬네일 삭제” / “USB 목록 우상단 휴지통 버튼”
+* 수정 : 마이너 버그 수정
+
+# v3.5.8
+## [En]
+* Added : stream - support RTMP streaming
+* Improved : provide playlist when playing URL
+* Improved : video editing adjustment(+/-) video pause move to the screen
+* Fixed: Minor bug
+
+## [Ko]
+* 추가 : 스트림 - RTMP 스트리밍 지원
+* 개선 : URL 재생시 플레이리스트 지원
+* 개선 : 비디오 편집 조절(+/-) 영상 일시정지 화면이동
+* 수정 : 마이너 버그 수정
+
+# v3.5.7
+## [En]
+* Added: Enhanced connection for URL streaming link
+* Added: replaced storage icon
+* Fixed: Minor bug
+
+## [Ko]
+* 개선 : URL 스트리밍 링크 연결 보강
+* 개선 : 스토리지 아이콘 교체
+* 수정 : 마이너 버그 수정
+
 # v3.5.6
 ## [En]
 * Added: Streaming URLs to Network(STREAM) Service
