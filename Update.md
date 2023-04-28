@@ -1,3 +1,12 @@
+# v3.6.0
+## [En]
+* Fixed : ‘TREND search(YouTube)’ service
+* Fixed : Minor bug
+
+## [Ko]
+* 수정 : ‘트랜드 검색(YouTube)' 서비스 수정 
+* 수정 : 마이너 버그 수정
+
 # v3.5.9
 ## [En]
 * Added: OTG Video Playback (Subtitle Support)
