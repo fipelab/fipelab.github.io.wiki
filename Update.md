@@ -1,3 +1,45 @@
+# v3.6.5(Coming soon) 
+## [En]
+* Added : Audio equalizer function
+* Added : Web and Social Media Video Download Service (Beta)
+* Fixed : Minor bug
+
+## [Ko]
+* 추가 : 오디오 이퀼라이저 기능
+* 추가 : 웹 및 소셜 미디어 비디오 다운로드 서비스(베타)
+* 수정 : 마이너 버그 수정
+
+# v3.6.4
+## [En]
+* Added : Video Auto Rotation ON/OFF Settings
+* Fixed : Minor bug
+
+## [Ko]
+* 추가 : 비디오 자동 회전 ON/OFF 설정값
+* 수정 : 마이너 버그 수정
+
+# v3.6.2
+## [En]
+* Added : Preview player ON/OFF settings
+* Fixed : Minor bug
+
+## [Ko]
+* 추가 : 미리보기 플레이어 ON/OFF 설정값
+* 수정 : 마이너 버그 수정
+
+# v3.6.1
+## [En]
+* Added : Change HW decoder priority (HW-FX-SW) and add setting value
+* Added : HW 4x speed support
+* Improved : Removed unnecessary TAG  during SRT subtitles
+* Fixed : A bug that doesn't show some subtitles at the start of Full PIP
+
+## [Ko]
+* 추가 : HW 디코더 우선순위 변경(HW-FX-SW) 및 설정값 추가
+* 추가 : HW 4배속 지원
+* 개선 : SRT 자막 중 불필요한 태그 노출 제거 : {/an8} 태그 테스트는 드라마 '패밀리' 4화에서 확인
+* 수정 : Full PIP 시작시 간헐적으로 일부 자막이 안나오는 버그
+
 # v3.6.0
 ## [En]
 * Fixed : ‘TREND search(YouTube)’ service
