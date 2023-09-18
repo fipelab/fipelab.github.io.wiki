@@ -1,12 +1,12 @@
-# v3.6.5(Coming soon) 
+# v3.6.5 
 ## [En]
-* Added : Audio equalizer function
 * Added : Web and Social Media Video Download Service (Beta)
+* Fixed : HW Bug when playing ‘Secret Video’
 * Fixed : Minor bug
 
 ## [Ko]
-* 추가 : 오디오 이퀼라이저 기능
 * 추가 : 웹 및 소셜 미디어 비디오 다운로드 서비스(베타)
+* 수정 : 시크릿 영상 HW 재생시 버그 수정
 * 수정 : 마이너 버그 수정
 
 # v3.6.4
