@@ -1,3 +1,16 @@
+# v3.7.0 
+## [En]
+* Added : Audio Equalizer function
+* Improved : Targeting Android 13(API Level 33) and higher
+* Improved : SNS Video Downloader function
+* Fixed : Minor bug
+
+## [Ko]
+* 추가 : 오디오 이퀼라이저 기능
+* 개선 : 안드로이드13(API 수준 33) 이상 타겟팅
+* 개선 : 소셜 미디어 비디오 다운로더 기능 개선
+* 수정 : 마이너 버그 수정
+
 # v3.6.5 
 ## [En]
 * Added : Web and Social Media Video Download Service (Beta)
